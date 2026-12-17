@@ -1,0 +1,6 @@
+entorno_proyecto/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+tests/test_sectores.py
