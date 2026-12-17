@@ -82,8 +82,8 @@ practica_python_postgresql/
 ### 1. Clonar el repositorio
 
 ```cmd
-git clone URL_DEL_REPOSITORIO
-cd practica_python_postgresql
+git clone https://github.com/SolitaMRSoftware/gestion-mantenimiento-industrial.git
+cd gestion-mantenimiento-industrial
 ```
 
 ### 2. Crear y activar el entorno virtual
