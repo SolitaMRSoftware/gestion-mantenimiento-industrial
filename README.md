@@ -108,7 +108,10 @@ Desde pgAdmin, crear una base de datos vacía con el siguiente nombre:
 
 `gestion_mantenimiento_industrial`
 
+
 ### 5. Restaurar la estructura y los datos
+
+Los siguientes comandos utilizan como ejemplo la ruta de instalación de PostgreSQL 18 en Windows. Si PostgreSQL está instalado en otra ubicación o versión, se debe adaptar la ruta de `psql.exe` según la instalación correspondiente.
 
 Desde CMD, ubicado en la carpeta raíz del proyecto, ejecutar:
 
@@ -129,8 +132,10 @@ Ingresar la contraseña del usuario de PostgreSQL cuando sea solicitada.
 En Windows (CMD):
 
 ```cmd
-set DB_PASSWORD=tu_contraseña
+set "DB_PASSWORD=tu_contraseña"
 ```
+
+Esta variable debe configurarse en la misma ventana de CMD desde la que se ejecuta la aplicación. Si se cierra la terminal, será necesario configurarla nuevamente.
 
 Reemplazar `tu_contraseña` por la contraseña del usuario de PostgreSQL.
 
