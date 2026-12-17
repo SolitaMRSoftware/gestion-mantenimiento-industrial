@@ -57,7 +57,8 @@ practica_python_postgresql/
 │
 ├── main.py
 ├── .gitignore
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ### Organización de los módulos
